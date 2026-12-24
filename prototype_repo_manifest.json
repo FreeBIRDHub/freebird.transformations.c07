@@ -1,0 +1,54 @@
+{
+  "dependency_resolution": "recursive",
+  "modules": [
+    {
+      "module_id": "freebird.transformations.c07",
+      "path": ".",
+      "version": "v1.3.0"
+    },
+    {
+      "module_id": "freebird.configuration.corep",
+      "source": {
+        "branch": "v1.3.0",
+        "commit": "8ffe3384bdbd164cfef844982c3cc01cfee16ac5",
+        "path": ".",
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.configuration.corep"
+      },
+      "version": "v1.3.0"
+    },
+    {
+      "module_id": "freebird.input-extensions.c07",
+      "source": {
+        "branch": "v1.3.0",
+        "commit": "b2deac7417d539630f15df9d4fb0b6309058657d",
+        "path": ".",
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.input-extensions.c07"
+      },
+      "version": "v1.3.0"
+    },
+    {
+      "module_id": "freebird.reference-output-layer.c07",
+      "source": {
+        "branch": "v1.3.0",
+        "commit": "47fcfe2a6b40be87e3e7ade5c31bbeb3ea40ebcd",
+        "path": ".",
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.reference-output-layer.c07"
+      },
+      "version": "v1.3.0"
+    },
+    {
+      "module_id": "freebird.semantic-integrations.c07",
+      "source": {
+        "branch": "v1.3.0",
+        "commit": "48413d3e2143a0049dc30027cd55ddbdd0eb0cd6",
+        "path": ".",
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.semantic-integrations.c07"
+      },
+      "version": "v1.3.0"
+    }
+  ],
+  "publication_release": "v1.3.0",
+  "root_module_id": "freebird.transformations.c07",
+  "schema_version": 2,
+  "smcubes_standard": "2.0"
+}

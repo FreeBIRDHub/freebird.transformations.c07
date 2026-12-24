@@ -1,0 +1,65 @@
+{
+  "artefact_paths": "module",
+  "artefacts": [
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_link.csv",
+      "rows_written": 887,
+      "semantic_type": "cube_link",
+      "sha256": "566e555ce23ba41f8ee82e1a8e906d527ac5e16814cc9d372a83060251ecc1c5",
+      "source_file": "artefacts/smcubes_artefacts/cube_link.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_structure_item_link.csv",
+      "rows_written": 910,
+      "semantic_type": "cube_structure_item_link",
+      "sha256": "79372b4d0f4c6a75f4eed92a58ee3f5264802ede2ecb40954845db92237e14ba",
+      "source_file": "artefacts/smcubes_artefacts/cube_structure_item_link.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/logical_transformation_rule.csv",
+      "rows_written": 871,
+      "semantic_type": "logical_transformation_rule",
+      "sha256": "177ae545489b8b9f9bab60d307628a2163465000e11596c2ae7d7acc5be5d226",
+      "source_file": "artefacts/smcubes_artefacts/logical_transformation_rule.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/routine.csv",
+      "rows_written": 952,
+      "semantic_type": "routine",
+      "sha256": "1e78add77e74063ee42aec82bfec928c39fd737376ee34fc9806c60d64f8d05d",
+      "source_file": "artefacts/smcubes_artefacts/routine.csv"
+    }
+  ],
+  "dependency_types": {
+    "derived_from": [
+      "freebird.configuration.corep",
+      "freebird.semantic-integrations.c07"
+    ],
+    "references": [
+      "freebird.input-extensions.c07",
+      "freebird.reference-output-layer.c07"
+    ]
+  },
+  "dependency_versions": {
+    "freebird.configuration.corep": "v1.3.0",
+    "freebird.input-extensions.c07": "v1.3.0",
+    "freebird.reference-output-layer.c07": "v1.3.0",
+    "freebird.semantic-integrations.c07": "v1.3.0"
+  },
+  "description": "C 07.00.a join and datapoint transformations recreated with BIRD-EX from the OpenSINT_COREP_SMC2 Python.",
+  "module_id": "freebird.transformations.c07",
+  "module_type": "cube_links",
+  "publication_release": "v1.3.0",
+  "repository_source": {
+    "branch": "v1.3.0",
+    "path": ".",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.transformations.c07"
+  },
+  "smcubes_standard": "2.0",
+  "status": "release",
+  "version": "v1.3.0"
+}
